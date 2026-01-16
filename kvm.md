@@ -6,7 +6,7 @@
 
  CPU一核 内存4G 硬盘40G 镜像选择CentOS7 要开启**CPU虚拟化**	
 
-![image-20260106140402514](C:\Users\16791\AppData\Roaming\Typora\typora-user-images\image-20260106140402514.png)
+![image-20260106140402514](image-20260106140402514.png)
 
 #### 1.2 替换阿里yum源
 
@@ -255,4 +255,5 @@ scp -rp root@192.168.3.128:/opt/\{centos7.qcwo2,centos7.xml\} /opt
 define centos7.xml
 virsh start centos7
 ```
+
 
